@@ -1,0 +1,323 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC\\Desktop\\ProjectC#\\InventoryManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AE845FC4-E77A-40F4-8049-F00CAC5D2868}|InventoryManagementSystem.csproj|c:\\users\\pc\\desktop\\projectc#\\inventorymanagementsystem\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE845FC4-E77A-40F4-8049-F00CAC5D2868}|InventoryManagementSystem.csproj|solutionrelative:services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE845FC4-E77A-40F4-8049-F00CAC5D2868}|InventoryManagementSystem.csproj|c:\\users\\pc\\desktop\\projectc#\\inventorymanagementsystem\\data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE845FC4-E77A-40F4-8049-F00CAC5D2868}|InventoryManagementSystem.csproj|solutionrelative:data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE845FC4-E77A-40F4-8049-F00CAC5D2868}|InventoryManagementSystem.csproj|c:\\users\\pc\\desktop\\projectc#\\inventorymanagementsystem\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AE845FC4-E77A-40F4-8049-F00CAC5D2868}|InventoryManagementSystem.csproj|solutionrelative:loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE845FC4-E77A-40F4-8049-F00CAC5D2868}|InventoryManagementSystem.csproj|c:\\users\\pc\\desktop\\projectc#\\inventorymanagementsystem\\repositories\\implementations\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE845FC4-E77A-40F4-8049-F00CAC5D2868}|InventoryManagementSystem.csproj|solutionrelative:repositories\\implementations\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE845FC4-E77A-40F4-8049-F00CAC5D2868}|InventoryManagementSystem.csproj|c:\\users\\pc\\desktop\\projectc#\\inventorymanagementsystem\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE845FC4-E77A-40F4-8049-F00CAC5D2868}|InventoryManagementSystem.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE845FC4-E77A-40F4-8049-F00CAC5D2868}|InventoryManagementSystem.csproj|c:\\users\\pc\\desktop\\projectc#\\inventorymanagementsystem\\repositories\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE845FC4-E77A-40F4-8049-F00CAC5D2868}|InventoryManagementSystem.csproj|solutionrelative:repositories\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE845FC4-E77A-40F4-8049-F00CAC5D2868}|InventoryManagementSystem.csproj|c:\\users\\pc\\desktop\\projectc#\\inventorymanagementsystem\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AE845FC4-E77A-40F4-8049-F00CAC5D2868}|InventoryManagementSystem.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE845FC4-E77A-40F4-8049-F00CAC5D2868}|InventoryManagementSystem.csproj|c:\\users\\pc\\desktop\\projectc#\\inventorymanagementsystem\\manageuserform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE845FC4-E77A-40F4-8049-F00CAC5D2868}|InventoryManagementSystem.csproj|solutionrelative:manageuserform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE845FC4-E77A-40F4-8049-F00CAC5D2868}|InventoryManagementSystem.csproj|c:\\users\\pc\\desktop\\projectc#\\inventorymanagementsystem\\newuserdialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE845FC4-E77A-40F4-8049-F00CAC5D2868}|InventoryManagementSystem.csproj|solutionrelative:newuserdialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE845FC4-E77A-40F4-8049-F00CAC5D2868}|InventoryManagementSystem.csproj|c:\\users\\pc\\desktop\\projectc#\\inventorymanagementsystem\\resetpassworddialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE845FC4-E77A-40F4-8049-F00CAC5D2868}|InventoryManagementSystem.csproj|solutionrelative:resetpassworddialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE845FC4-E77A-40F4-8049-F00CAC5D2868}|InventoryManagementSystem.csproj|c:\\users\\pc\\desktop\\projectc#\\inventorymanagementsystem\\manageuserform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AE845FC4-E77A-40F4-8049-F00CAC5D2868}|InventoryManagementSystem.csproj|solutionrelative:manageuserform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE845FC4-E77A-40F4-8049-F00CAC5D2868}|InventoryManagementSystem.csproj|c:\\users\\pc\\desktop\\projectc#\\inventorymanagementsystem\\model\\currentuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE845FC4-E77A-40F4-8049-F00CAC5D2868}|InventoryManagementSystem.csproj|solutionrelative:model\\currentuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE845FC4-E77A-40F4-8049-F00CAC5D2868}|InventoryManagementSystem.csproj|c:\\users\\pc\\desktop\\projectc#\\inventorymanagementsystem\\repositories\\implementations\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE845FC4-E77A-40F4-8049-F00CAC5D2868}|InventoryManagementSystem.csproj|solutionrelative:repositories\\implementations\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE845FC4-E77A-40F4-8049-F00CAC5D2868}|InventoryManagementSystem.csproj|c:\\users\\pc\\desktop\\projectc#\\inventorymanagementsystem\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE845FC4-E77A-40F4-8049-F00CAC5D2868}|InventoryManagementSystem.csproj|solutionrelative:loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE845FC4-E77A-40F4-8049-F00CAC5D2868}|InventoryManagementSystem.csproj|c:\\users\\pc\\desktop\\projectc#\\inventorymanagementsystem\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE845FC4-E77A-40F4-8049-F00CAC5D2868}|InventoryManagementSystem.csproj|solutionrelative:services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE845FC4-E77A-40F4-8049-F00CAC5D2868}|InventoryManagementSystem.csproj|c:\\users\\pc\\desktop\\projectc#\\inventorymanagementsystem\\helper\\passwordhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE845FC4-E77A-40F4-8049-F00CAC5D2868}|InventoryManagementSystem.csproj|solutionrelative:helper\\passwordhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE845FC4-E77A-40F4-8049-F00CAC5D2868}|InventoryManagementSystem.csproj|c:\\users\\pc\\desktop\\projectc#\\inventorymanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE845FC4-E77A-40F4-8049-F00CAC5D2868}|InventoryManagementSystem.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE845FC4-E77A-40F4-8049-F00CAC5D2868}|InventoryManagementSystem.csproj|c:\\users\\pc\\desktop\\projectc#\\inventorymanagementsystem\\repositories\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE845FC4-E77A-40F4-8049-F00CAC5D2868}|InventoryManagementSystem.csproj|solutionrelative:repositories\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\ProjectC#\\InventoryManagementSystem\\Repositories\\Interfaces\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Interfaces\\IProductRepository.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\ProjectC#\\InventoryManagementSystem\\Repositories\\Interfaces\\IProductRepository.cs",
+              "RelativeToolTip": "Repositories\\Interfaces\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T09:46:07.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\ProjectC#\\InventoryManagementSystem\\Repositories\\Implementations\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Implementations\\ProductRepository.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\ProjectC#\\InventoryManagementSystem\\Repositories\\Implementations\\ProductRepository.cs",
+              "RelativeToolTip": "Repositories\\Implementations\\ProductRepository.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAAwIAAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T09:31:19.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CurrentUser.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\ProjectC#\\InventoryManagementSystem\\Model\\CurrentUser.cs",
+              "RelativeDocumentMoniker": "Model\\CurrentUser.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\ProjectC#\\InventoryManagementSystem\\Model\\CurrentUser.cs",
+              "RelativeToolTip": "Model\\CurrentUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T08:08:01.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PasswordHelper.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\ProjectC#\\InventoryManagementSystem\\Helper\\PasswordHelper.cs",
+              "RelativeDocumentMoniker": "Helper\\PasswordHelper.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\ProjectC#\\InventoryManagementSystem\\Helper\\PasswordHelper.cs",
+              "RelativeToolTip": "Helper\\PasswordHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T08:07:53.339Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DbInitializer.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\ProjectC#\\InventoryManagementSystem\\Data\\DbInitializer.cs",
+              "RelativeDocumentMoniker": "Data\\DbInitializer.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\ProjectC#\\InventoryManagementSystem\\Data\\DbInitializer.cs",
+              "RelativeToolTip": "Data\\DbInitializer.cs",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T08:07:20.478Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\ProjectC#\\InventoryManagementSystem\\LoginForm.cs",
+              "RelativeDocumentMoniker": "LoginForm.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\ProjectC#\\InventoryManagementSystem\\LoginForm.cs [Design]",
+              "RelativeToolTip": "LoginForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T08:06:31.434Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\ProjectC#\\InventoryManagementSystem\\LoginForm.cs",
+              "RelativeDocumentMoniker": "LoginForm.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\ProjectC#\\InventoryManagementSystem\\LoginForm.cs",
+              "RelativeToolTip": "LoginForm.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T08:03:14.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\ProjectC#\\InventoryManagementSystem\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\ProjectC#\\InventoryManagementSystem\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAAgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T07:48:46.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ResetPasswordDialog.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\ProjectC#\\InventoryManagementSystem\\ResetPasswordDialog.cs",
+              "RelativeDocumentMoniker": "ResetPasswordDialog.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\ProjectC#\\InventoryManagementSystem\\ResetPasswordDialog.cs",
+              "RelativeToolTip": "ResetPasswordDialog.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAmwHYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T07:40:02.83Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "NewUserDialog.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\ProjectC#\\InventoryManagementSystem\\NewUserDialog.cs",
+              "RelativeDocumentMoniker": "NewUserDialog.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\ProjectC#\\InventoryManagementSystem\\NewUserDialog.cs",
+              "RelativeToolTip": "NewUserDialog.cs",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAmwIkAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T07:38:49.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ManageUserForm.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\ProjectC#\\InventoryManagementSystem\\ManageUserForm.cs",
+              "RelativeDocumentMoniker": "ManageUserForm.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\ProjectC#\\InventoryManagementSystem\\ManageUserForm.cs",
+              "RelativeToolTip": "ManageUserForm.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAF8AAABiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T07:33:49.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\ProjectC#\\InventoryManagementSystem\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\ProjectC#\\InventoryManagementSystem\\Services\\AuthService.cs",
+              "RelativeToolTip": "Services\\AuthService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAmwBgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T07:16:33.396Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\ProjectC#\\InventoryManagementSystem\\Services\\IAuthService.cs",
+              "RelativeDocumentMoniker": "Services\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\ProjectC#\\InventoryManagementSystem\\Services\\IAuthService.cs",
+              "RelativeToolTip": "Services\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T07:15:42.759Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\ProjectC#\\InventoryManagementSystem\\Repositories\\Implementations\\UserRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Implementations\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\ProjectC#\\InventoryManagementSystem\\Repositories\\Implementations\\UserRepository.cs",
+              "RelativeToolTip": "Repositories\\Implementations\\UserRepository.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAqwDcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T07:13:54.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\ProjectC#\\InventoryManagementSystem\\Repositories\\Interfaces\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Interfaces\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\ProjectC#\\InventoryManagementSystem\\Repositories\\Interfaces\\IUserRepository.cs",
+              "RelativeToolTip": "Repositories\\Interfaces\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T07:13:25.967Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ManageUserForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\ProjectC#\\InventoryManagementSystem\\ManageUserForm.cs",
+              "RelativeDocumentMoniker": "ManageUserForm.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\ProjectC#\\InventoryManagementSystem\\ManageUserForm.cs [Design]",
+              "RelativeToolTip": "ManageUserForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T07:06:27.759Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\ProjectC#\\InventoryManagementSystem\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\ProjectC#\\InventoryManagementSystem\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAEMBAAAAAAAAAAAAAFoBAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T06:50:04.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\ProjectC#\\InventoryManagementSystem\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\ProjectC#\\InventoryManagementSystem\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T06:49:50.215Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
